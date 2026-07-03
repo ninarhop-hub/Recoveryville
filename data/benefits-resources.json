@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Access Arkansas",
+    "category": "Arkansas Benefits",
+    "description": "Arkansas portal for SNAP, Health Care/Medicaid, and TEA applications and support.",
+    "url": "https://access.arkansas.gov/",
+    "phone": "1-855-372-1084",
+    "programs": [
+      "SNAP",
+      "Medicaid",
+      "TEA"
+    ]
+  },
+  {
+    "name": "Local DHS County Office Map",
+    "category": "Arkansas Benefits",
+    "description": "Find a local Arkansas DHS office for in-person help.",
+    "url": "https://humanservices.arkansas.gov/offices/dhs-county-office-map",
+    "phone": "1-855-372-1084",
+    "programs": [
+      "SNAP",
+      "Medicaid",
+      "TEA"
+    ]
+  },
+  {
+    "name": "Social Security Medicare Sign-Up",
+    "category": "Medicare",
+    "description": "Sign up for Medicare Part A and Part B through Social Security.",
+    "url": "https://www.ssa.gov/medicare/sign-up",
+    "phone": "1-800-772-1213",
+    "tty": "1-800-325-0778",
+    "programs": [
+      "Medicare"
+    ]
+  },
+  {
+    "name": "Medicare Plan Compare",
+    "category": "Medicare",
+    "description": "Compare Medicare Advantage and drug plans.",
+    "url": "https://www.medicare.gov/plan-compare/",
+    "phone": "1-800-633-4227",
+    "tty": "1-877-486-2048",
+    "programs": [
+      "Medicare Advantage",
+      "Part D"
+    ]
+  },
+  {
+    "name": "Medicare Care Compare",
+    "category": "Medicare Providers",
+    "description": "Find Medicare care providers and facilities.",
+    "url": "https://www.medicare.gov/care-compare/",
+    "phone": "1-800-633-4227",
+    "tty": "1-877-486-2048",
+    "programs": [
+      "Medicare Providers"
+    ]
+  },
+  {
+    "name": "SHIP Help",
+    "category": "Medicare Counseling",
+    "description": "Free, local, one-on-one Medicare insurance counseling.",
+    "url": "https://www.shiphelp.org/",
+    "phone": "877-839-2675",
+    "programs": [
+      "Medicare Counseling"
+    ]
+  },
+  {
+    "name": "USDA SNAP",
+    "category": "Federal SNAP Information",
+    "description": "Official federal SNAP program information.",
+    "url": "https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program",
+    "programs": [
+      "SNAP"
+    ]
+  },
+  {
+    "name": "USDA SNAP State Directory",
+    "category": "Federal SNAP Information",
+    "description": "USDA state directory for SNAP contact and application information.",
+    "url": "https://www.fns.usda.gov/snap/state-directory",
+    "programs": [
+      "SNAP"
+    ]
+  }
+]
