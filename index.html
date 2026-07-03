@@ -1,53 +1,114 @@
-[
-  {
-    "id": "resource-001",
-    "name": "Recovery Meetings",
-    "category": "Meetings",
-    "description": "Placeholder for AA, NA, SMART Recovery, Celebrate Recovery, CoDA, Al-Anon, and other recovery meetings.",
-    "state": "AR",
-    "county": "",
-    "city": "",
-    "website": "",
-    "phone": "",
-    "cost": "Free or varies",
-    "eligibility": "Open to people seeking recovery support",
-    "tags": ["recovery", "meetings", "support"],
-    "source": "Manual entry",
-    "last_verified": "",
-    "active": true
-  },
-  {
-    "id": "resource-002",
-    "name": "Document Replacement Guide",
-    "category": "Documents",
-    "description": "Placeholder for state ID, Social Security card, birth certificate, and other document replacement instructions.",
-    "state": "AR",
-    "county": "",
-    "city": "",
-    "website": "",
-    "phone": "",
-    "cost": "Varies",
-    "eligibility": "Depends on document type",
-    "tags": ["id", "documents", "birth certificate", "social security"],
-    "source": "Manual entry",
-    "last_verified": "",
-    "active": true
-  },
-  {
-    "id": "resource-003",
-    "name": "Workforce and Job Search Support",
-    "category": "Jobs",
-    "description": "Placeholder for job search, resume help, training programs, and second-chance employers.",
-    "state": "AR",
-    "county": "",
-    "city": "",
-    "website": "",
-    "phone": "",
-    "cost": "Free or varies",
-    "eligibility": "Depends on program",
-    "tags": ["jobs", "training", "resume", "second chance"],
-    "source": "Manual entry",
-    "last_verified": "",
-    "active": true
-  }
-]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recoveryville</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <h1>Recoveryville</h1>
+      <p>A practical support village for people rebuilding their lives in recovery.</p>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <a href="#start">Start Here</a>
+    <a href="#plan">Build My Plan</a>
+    <a href="#resources">Resources</a>
+    <a href="#meetings">Meetings</a>
+    <a href="#emergency">Emergency</a>
+  </nav>
+
+  <main>
+    <section id="start" class="hero">
+      <h2>Find your next right step.</h2>
+      <p>
+        Recoveryville helps people find recovery meetings, replace documents,
+        apply for benefits, get health insurance, look for work, and connect
+        with community support.
+      </p>
+      <a class="button" href="#plan">Build My Recovery Plan</a>
+    </section>
+
+    <section id="plan" class="card">
+      <h2>Build My Recovery Plan</h2>
+      <p>Select what you need help with today.</p>
+
+      <form id="planForm">
+        <label><input type="checkbox" value="meetings" /> I need recovery meetings</label>
+        <label><input type="checkbox" value="documents" /> I need ID, Social Security card, or birth certificate help</label>
+        <label><input type="checkbox" value="jobs" /> I need a job or training</label>
+        <label><input type="checkbox" value="insurance" /> I need health insurance</label>
+        <label><input type="checkbox" value="benefits" /> I need food, housing, or benefits</label>
+        <label><input type="checkbox" value="community" /> I need community support</label>
+        <label><input type="checkbox" value="crisis" /> I am in crisis or need urgent help</label>
+
+        <button type="submit">Create My Plan</button>
+      </form>
+
+      <div id="planResults" class="results"></div>
+    </section>
+
+    <section id="resources">
+      <h2>Resource Areas</h2>
+
+      <div class="grid">
+        <article class="resource-card">
+          <h3>Find Work</h3>
+          <p>Job search tools, second-chance employers, resumes, training, and workforce support.</p>
+        </article>
+
+        <article class="resource-card">
+          <h3>Get Documents</h3>
+          <p>Steps to replace a state ID, Social Security card, birth certificate, and other key documents.</p>
+        </article>
+
+        <article class="resource-card">
+          <h3>Health Insurance</h3>
+          <p>Medicaid, Marketplace coverage, clinics, mental health services, and treatment coverage.</p>
+        </article>
+
+        <article class="resource-card">
+          <h3>Benefits</h3>
+          <p>SNAP, housing help, transportation, food support, and other programs people may qualify for.</p>
+        </article>
+
+        <article class="resource-card">
+          <h3>Recovery Meetings</h3>
+          <p>AA, NA, SMART Recovery, Celebrate Recovery, CoDA, Al-Anon, and online options.</p>
+        </article>
+
+        <article class="resource-card">
+          <h3>Community Involvement</h3>
+          <p>Volunteer opportunities, peer support, events, mutual aid, and ways to build connection.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="meetings" class="card">
+      <h2>Recovery Meetings</h2>
+      <p>
+        This section will eventually include searchable recovery meetings by location,
+        type, day, time, and online/in-person status.
+      </p>
+    </section>
+
+    <section id="emergency" class="card emergency">
+      <h2>Emergency / Crisis Help</h2>
+      <p>
+        If someone is in immediate danger, call 911 or go to the nearest emergency room.
+        This section can include crisis lines, detox options, shelters, and urgent support.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Recoveryville is a practical resource hub. It is not a substitute for medical, legal, or emergency services.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
