@@ -1,0 +1,86 @@
+const recommendations = {
+  meetings: {
+    title: "Find a recovery meeting",
+    steps: [
+      "Choose the type of meeting that feels right: AA, NA, SMART Recovery, Celebrate Recovery, CoDA, Al-Anon, or another support group.",
+      "Look for a meeting today or within the next 24 hours.",
+      "Save the meeting time, address, and contact information."
+    ]
+  },
+  documents: {
+    title: "Replace important documents",
+    steps: [
+      "Start with a state ID or driver's license if you do not have one.",
+      "Check what documents you already have: birth certificate, Social Security card, proof of address, or insurance card.",
+      "Use the document replacement guide to figure out the next office or application."
+    ]
+  },
+  jobs: {
+    title: "Look for work or training",
+    steps: [
+      "Identify jobs that fit your transportation, schedule, background, recovery needs, and legal history.",
+      "Create or update a basic resume.",
+      "Look for recovery-friendly, second-chance, or workforce-supported employers."
+    ]
+  },
+  insurance: {
+    title: "Apply for health insurance",
+    steps: [
+      "Check Medicaid eligibility first.",
+      "If Medicaid does not fit, check Marketplace insurance options.",
+      "Look for free or low-cost clinics while insurance is pending."
+    ]
+  },
+  benefits: {
+    title: "Check benefits and basic needs",
+    steps: [
+      "Check possible eligibility for SNAP, Medicaid, housing support, food pantries, and transportation assistance.",
+      "Gather income, household, identity, and address information.",
+      "Start with the benefit that solves the most urgent need."
+    ]
+  },
+  community: {
+    title: "Connect with community support",
+    steps: [
+      "Look for volunteer opportunities, peer groups, recovery events, or mutual aid.",
+      "Choose one community action that feels manageable this week.",
+      "Save the contact information for one person, group, or organization."
+    ]
+  },
+  crisis: {
+    title: "Get urgent support",
+    steps: [
+      "If there is immediate danger, call 911 or go to the nearest emergency room.",
+      "Contact a crisis line, detox center, shelter, or urgent mental health provider.",
+      "Do not wait to ask for help if safety is at risk."
+    ]
+  }
+};
+
+const form = document.getElementById("planForm");
+const results = document.getElementById("planResults");
+
+form.addEventListener("submit", function(event) {
+  event.preventDefault();
+
+  const selected = Array.from(document.querySelectorAll("input[type='checkbox']:checked"))
+    .map(input => input.value);
+
+  if (selected.length === 0) {
+    results.innerHTML = "<p>Please select at least one area where you need help.</p>";
+    return;
+  }
+
+  let html = "<h3>Your Recovery Plan</h3>";
+
+  selected.forEach(key => {
+    const item = recommendations[key];
+    html += `<section class="plan-item"><h4>${item.title}</h4><ul>`;
+    item.steps.forEach(step => {
+      html += `<li>${step}</li>`;
+    });
+    html += "</ul></section>";
+  });
+
+  results.innerHTML = html;
+});
