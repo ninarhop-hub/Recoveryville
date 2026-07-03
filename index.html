@@ -16,6 +16,7 @@
       </div>
     </div>
   </header>
+
   <nav class="nav" aria-label="Main navigation">
     <a href="index.html" class="active">Home</a>
     <a href="pages/work.html">Find Work</a>
@@ -51,23 +52,56 @@
       </aside>
     </section>
 
-    <section id="plan" class="card">
+    <section id="plan" class="card plan-builder">
       <p class="section-label">Guided support</p>
       <h2>Build My Recovery Plan</h2>
-      <p>Select what you need help with today. Recoveryville will create a basic checklist.</p>
+      <p class="lead">
+        Select what someone needs help with today. Recoveryville will organize the choices into
+        immediate steps, this-week steps, and practical resources.
+      </p>
 
-      <form id="planForm" class="checklist-form">
-        <label><input type="checkbox" value="meetings" /> <span>I need recovery meetings</span></label>
-        <label><input type="checkbox" value="documents" /> <span>I need ID, Social Security card, or birth certificate help</span></label>
-        <label><input type="checkbox" value="jobs" /> <span>I need a job or training</span></label>
-        <label><input type="checkbox" value="insurance" /> <span>I need health insurance</span></label>
-        <label><input type="checkbox" value="benefits" /> <span>I need food, housing, or benefits</span></label>
-        <label><input type="checkbox" value="community" /> <span>I need community support</span></label>
-        <label><input type="checkbox" value="urgent" /> <span>I need urgent support</span></label>
-        <button type="submit">Create My Plan</button>
+      <form id="planForm" class="plan-form">
+        <fieldset>
+          <legend>Recovery support</legend>
+          <label><input type="checkbox" value="meetings" /> <span>I need recovery meetings or peer support</span></label>
+          <label><input type="checkbox" value="sponsor" /> <span>I need help finding a sponsor, mentor, or support person</span></label>
+          <label><input type="checkbox" value="routine" /> <span>I need structure, routine, or daily accountability</span></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Basic needs</legend>
+          <label><input type="checkbox" value="food" /> <span>I need food or SNAP help</span></label>
+          <label><input type="checkbox" value="housing" /> <span>I need housing, shelter, or recovery housing help</span></label>
+          <label><input type="checkbox" value="transportation" /> <span>I need transportation help</span></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Documents and benefits</legend>
+          <label><input type="checkbox" value="documents" /> <span>I need ID, Social Security card, birth certificate, or proof documents</span></label>
+          <label><input type="checkbox" value="benefits" /> <span>I need benefits, Medicaid, SNAP, or eligibility help</span></label>
+          <label><input type="checkbox" value="insurance" /> <span>I need health insurance or low-cost care</span></label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Work and connection</legend>
+          <label><input type="checkbox" value="jobs" /> <span>I need a job, training, or resume help</span></label>
+          <label><input type="checkbox" value="community" /> <span>I need community support, volunteering, or connection</span></label>
+          <label><input type="checkbox" value="family" /> <span>I need family/support-person resources</span></label>
+        </fieldset>
+
+        <fieldset class="urgent-fieldset">
+          <legend>Urgent needs</legend>
+          <label><input type="checkbox" value="urgent" /> <span>I need urgent support or safety planning</span></label>
+          <label><input type="checkbox" value="detox" /> <span>I may need detox, withdrawal support, or medical care</span></label>
+        </fieldset>
+
+        <div class="plan-controls">
+          <button type="submit">Create My Plan</button>
+          <button type="button" class="button secondary" id="clearPlan">Clear</button>
+        </div>
       </form>
 
-      <div id="planResults" class="results" aria-live="polite"></div>
+      <div id="planResults" class="results plan-results" aria-live="polite"></div>
     </section>
 
     <section class="category-section">
@@ -87,7 +121,7 @@
       <p class="section-label">How the site will grow</p>
       <h2>Beyond the front page</h2>
       <p>
-        Each area now has its own page. The resource directory can later connect to
+        Each area has its own page. The resource directory can later connect to
         Google Sheets and Apps Script so resources can be updated without editing HTML.
       </p>
     </section>
