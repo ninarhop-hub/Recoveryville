@@ -15,7 +15,7 @@
     "name": "Local DHS County Office Map",
     "category": "Arkansas Benefits",
     "description": "Find a local Arkansas DHS office for in-person help.",
-    "url": "https://humanservices.arkansas.gov/offices/dhs-county-office-map",
+    "url": "https://humanservices.arkansas.gov/contact-us/county-offices-map/",
     "phone": "1-855-372-1084",
     "programs": [
       "SNAP",
@@ -83,6 +83,46 @@
     "url": "https://www.fns.usda.gov/snap/state-directory",
     "programs": [
       "SNAP"
+    ]
+  },
+  {
+    "name": "Arkansas DHS SNAP",
+    "category": "Arkansas Benefits",
+    "description": "Arkansas DHS page for Supplemental Nutrition Assistance Program information.",
+    "url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/supplemental-nutrition-assistance-snap/",
+    "phone": "1-855-372-1084",
+    "programs": [
+      "SNAP"
+    ]
+  },
+  {
+    "name": "Arkansas DHS TEA/TANF",
+    "category": "Arkansas Benefits",
+    "description": "Arkansas DHS page for Temporary Assistance for Needy Families / Transitional Employment Assistance information.",
+    "url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/temporary-assistance-for-needy-families/",
+    "phone": "1-855-372-1084",
+    "programs": [
+      "TEA",
+      "TANF"
+    ]
+  },
+  {
+    "name": "Arkansas Medicaid Provider Search",
+    "category": "Medicaid Providers",
+    "description": "Official Arkansas Medicaid provider search.",
+    "url": "https://portal.mmis.arkansas.gov/armedicaid/member/Resources/SearchProviders/tabid/97/Default.aspx",
+    "programs": [
+      "Medicaid Providers"
+    ]
+  },
+  {
+    "name": "Arkansas DHS NET Transportation",
+    "category": "Transportation",
+    "description": "Arkansas DHS page for Non-Emergency Transportation information.",
+    "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/net-non-emergency-transportation/",
+    "programs": [
+      "Medicaid Transportation",
+      "NET"
     ]
   }
 ]
