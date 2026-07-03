@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="stylesheet" href="style.css" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Recoveryville</title>
@@ -9,99 +8,87 @@
 </head>
 <body>
   <header class="site-header">
-    <div>
-      <h1>Recoveryville</h1>
-      <p>A practical support village for people rebuilding their lives in recovery.</p>
+    <div class="header-inner">
+      <div>
+        <p class="eyebrow">Recovery support • resources • next steps</p>
+        <h1>Recoveryville</h1>
+        <p class="header-subtitle">A practical support village for people rebuilding their lives in recovery.</p>
+      </div>
     </div>
   </header>
-
-  <nav class="nav">
-    <a href="#start">Start Here</a>
-    <a href="#plan">Build My Plan</a>
-    <a href="#resources">Resources</a>
-    <a href="#meetings">Meetings</a>
-    <a href="#emergency">Emergency</a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="index.html" class="active">Home</a>
+    <a href="pages/work.html">Find Work</a>
+    <a href="pages/documents.html">Documents</a>
+    <a href="pages/insurance.html">Insurance</a>
+    <a href="pages/benefits.html">Benefits</a>
+    <a href="pages/meetings.html">Meetings</a>
+    <a href="pages/community.html">Community</a>
+    <a href="pages/resources.html">Directory</a>
   </nav>
 
   <main>
-    <section id="start" class="hero">
-      <h2>Find your next right step.</h2>
-      <p>
-        Recoveryville helps people find recovery meetings, replace documents,
-        apply for benefits, get health insurance, look for work, and connect
-        with community support.
-      </p>
-      <a class="button" href="#plan">Build My Recovery Plan</a>
+    <section class="hero" id="start">
+      <div class="hero-copy">
+        <p class="section-label">Start here</p>
+        <h2>Find your next right step.</h2>
+        <p>
+          Recoveryville is a guided support hub for people rebuilding life in recovery.
+          The site connects people to practical next steps: documents, work, benefits,
+          health insurance, recovery meetings, community support, and urgent help.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#plan">Build My Recovery Plan</a>
+          <a class="button secondary" href="pages/resources.html">Browse the Directory</a>
+        </div>
+      </div>
+      <aside class="quick-card">
+        <h3>Quick paths</h3>
+        <a href="pages/meetings.html">I need a meeting</a>
+        <a href="pages/documents.html">I need ID or documents</a>
+        <a href="pages/benefits.html">I need benefits or food support</a>
+        <a href="pages/resources.html">I need the full directory</a>
+      </aside>
     </section>
 
     <section id="plan" class="card">
+      <p class="section-label">Guided support</p>
       <h2>Build My Recovery Plan</h2>
-      <p>Select what you need help with today.</p>
+      <p>Select what you need help with today. Recoveryville will create a basic checklist.</p>
 
-      <form id="planForm">
-        <label><input type="checkbox" value="meetings" /> I need recovery meetings</label>
-        <label><input type="checkbox" value="documents" /> I need ID, Social Security card, or birth certificate help</label>
-        <label><input type="checkbox" value="jobs" /> I need a job or training</label>
-        <label><input type="checkbox" value="insurance" /> I need health insurance</label>
-        <label><input type="checkbox" value="benefits" /> I need food, housing, or benefits</label>
-        <label><input type="checkbox" value="community" /> I need community support</label>
-        <label><input type="checkbox" value="crisis" /> I am in crisis or need urgent help</label>
-
+      <form id="planForm" class="checklist-form">
+        <label><input type="checkbox" value="meetings" /> <span>I need recovery meetings</span></label>
+        <label><input type="checkbox" value="documents" /> <span>I need ID, Social Security card, or birth certificate help</span></label>
+        <label><input type="checkbox" value="jobs" /> <span>I need a job or training</span></label>
+        <label><input type="checkbox" value="insurance" /> <span>I need health insurance</span></label>
+        <label><input type="checkbox" value="benefits" /> <span>I need food, housing, or benefits</span></label>
+        <label><input type="checkbox" value="community" /> <span>I need community support</span></label>
+        <label><input type="checkbox" value="urgent" /> <span>I need urgent support</span></label>
         <button type="submit">Create My Plan</button>
       </form>
 
-      <div id="planResults" class="results"></div>
+      <div id="planResults" class="results" aria-live="polite"></div>
     </section>
 
-    <section id="resources">
+    <section class="category-section">
+      <p class="section-label">Village areas</p>
       <h2>Resource Areas</h2>
-
       <div class="grid">
-        <article class="resource-card">
-          <h3>Find Work</h3>
-          <p>Job search tools, second-chance employers, resumes, training, and workforce support.</p>
-        </article>
-
-        <article class="resource-card">
-          <h3>Get Documents</h3>
-          <p>Steps to replace a state ID, Social Security card, birth certificate, and other key documents.</p>
-        </article>
-
-        <article class="resource-card">
-          <h3>Health Insurance</h3>
-          <p>Medicaid, Marketplace coverage, clinics, mental health services, and treatment coverage.</p>
-        </article>
-
-        <article class="resource-card">
-          <h3>Benefits</h3>
-          <p>SNAP, housing help, transportation, food support, and other programs people may qualify for.</p>
-        </article>
-
-        <article class="resource-card">
-          <h3>Recovery Meetings</h3>
-          <p>AA, NA, SMART Recovery, Celebrate Recovery, CoDA, Al-Anon, and online options.</p>
-        </article>
-
-        <article class="resource-card">
-          <h3>Community Involvement</h3>
-          <p>Volunteer opportunities, peer support, events, mutual aid, and ways to build connection.</p>
-        </article>
+        <article class="resource-card"><h3>Find Work</h3><p>Job search tools, second-chance employers, resumes, training, and workforce support.</p><a href="pages/work.html">Open Find Work</a></article>
+        <article class="resource-card"><h3>Get Documents</h3><p>Steps to replace a state ID, Social Security card, birth certificate, and other key documents.</p><a href="pages/documents.html">Open Documents</a></article>
+        <article class="resource-card"><h3>Health Insurance</h3><p>Medicaid, Marketplace coverage, clinics, mental health services, and treatment coverage.</p><a href="pages/insurance.html">Open Insurance</a></article>
+        <article class="resource-card"><h3>Benefits</h3><p>SNAP, housing help, transportation, food support, and other programs people may qualify for.</p><a href="pages/benefits.html">Open Benefits</a></article>
+        <article class="resource-card"><h3>Recovery Meetings</h3><p>AA, NA, SMART Recovery, Celebrate Recovery, CoDA, Al-Anon, and online options.</p><a href="pages/meetings.html">Open Meetings</a></article>
+        <article class="resource-card"><h3>Community Involvement</h3><p>Volunteer opportunities, peer support, events, mutual aid, and ways to build connection.</p><a href="pages/community.html">Open Community</a></article>
       </div>
     </section>
 
-    <section id="meetings" class="card">
-      <h2>Recovery Meetings</h2>
+    <section class="card callout">
+      <p class="section-label">How the site will grow</p>
+      <h2>Beyond the front page</h2>
       <p>
-        This section will eventually include searchable recovery meetings by location,
-        type, day, time, and online/in-person status.
-      </p>
-    </section>
-
-    <section id="emergency" class="card emergency">
-      <h2>Emergency / Crisis Help</h2>
-      <p>
-        If someone is in immediate danger, call 911 or go to the nearest emergency room.
-        This section can include crisis lines, detox options, shelters, and urgent support.
+        Each area now has its own page. The resource directory can later connect to
+        Google Sheets and Apps Script so resources can be updated without editing HTML.
       </p>
     </section>
   </main>
@@ -109,7 +96,6 @@
   <footer>
     <p>Recoveryville is a practical resource hub. It is not a substitute for medical, legal, or emergency services.</p>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>

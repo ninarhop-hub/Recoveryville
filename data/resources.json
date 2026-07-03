@@ -11,7 +11,11 @@
     "phone": "",
     "cost": "Free or varies",
     "eligibility": "Open to people seeking recovery support",
-    "tags": ["recovery", "meetings", "support"],
+    "tags": [
+      "recovery",
+      "meetings",
+      "support"
+    ],
     "source": "Manual entry",
     "last_verified": "",
     "active": true
@@ -28,7 +32,12 @@
     "phone": "",
     "cost": "Varies",
     "eligibility": "Depends on document type",
-    "tags": ["id", "documents", "birth certificate", "social security"],
+    "tags": [
+      "id",
+      "documents",
+      "birth certificate",
+      "social security"
+    ],
     "source": "Manual entry",
     "last_verified": "",
     "active": true
@@ -45,7 +54,34 @@
     "phone": "",
     "cost": "Free or varies",
     "eligibility": "Depends on program",
-    "tags": ["jobs", "training", "resume", "second chance"],
+    "tags": [
+      "jobs",
+      "training",
+      "resume",
+      "second chance"
+    ],
+    "source": "Manual entry",
+    "last_verified": "",
+    "active": true
+  },
+  {
+    "id": "resource-004",
+    "name": "Health Insurance and Benefits Screening",
+    "category": "Benefits",
+    "description": "Placeholder for Medicaid, SNAP, Marketplace insurance, food support, and other eligibility resources.",
+    "state": "AR",
+    "county": "",
+    "city": "",
+    "website": "",
+    "phone": "",
+    "cost": "Free",
+    "eligibility": "Depends on income, household, disability status, and program rules",
+    "tags": [
+      "medicaid",
+      "snap",
+      "insurance",
+      "benefits"
+    ],
     "source": "Manual entry",
     "last_verified": "",
     "active": true
