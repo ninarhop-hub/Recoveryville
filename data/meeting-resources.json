@@ -95,7 +95,7 @@
     "category": "Methamphetamine",
     "type": "Meeting directory",
     "description": "Crystal Meth Anonymous meeting directory.",
-    "url": "https://crystalmeth.org/meetings/",
+    "url": "https://www.crystalmeth.org/meetings/",
     "best_for": "Finding CMA meetings for people seeking recovery from crystal meth.",
     "notes": "Includes in-person and online meeting options where available."
   },
@@ -125,7 +125,7 @@
     "category": "Sexual behavior",
     "type": "Meeting finder",
     "description": "SAA meeting search for in-person, telemeetings, and online meetings.",
-    "url": "https://saa-recovery.org/meetings/",
+    "url": "https://www.saa-meetings.org/",
     "best_for": "Finding SAA meetings and telemeetings.",
     "notes": "Use privacy judgment when searching or attending."
   }

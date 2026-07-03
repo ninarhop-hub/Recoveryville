@@ -1,0 +1,262 @@
+[
+  {
+    "url": "https://aa-intergroup.org/meetings/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://aa-intergroup.org/meetings/",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:28; pages/meetings.html:126"
+  },
+  {
+    "url": "https://access.arkansas.gov/",
+    "status": "404",
+    "code": 404,
+    "final_url": "https://access.arkansas.gov:443/Learn/Home",
+    "redirected": true,
+    "error": "HTTP Error 404: Not Found",
+    "files": "data/benefits-resources.json; pages/benefits.html",
+    "lines": "data/benefits-resources.json:6; pages/benefits.html:64; pages/benefits.html:112; pages/benefits.html:184; pages/benefits.html:237; pages/benefits.html:437; pages/benefits.html:487"
+  },
+  {
+    "url": "https://adultchildren.org/meeting-search/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://adultchildren.org/meeting-search/",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:78; pages/meetings.html:186"
+  },
+  {
+    "url": "https://al-anon.org/al-anon-meetings/find-an-al-anon-meeting/",
+    "status": "error",
+    "code": null,
+    "final_url": "https://al-anon.org/al-anon-meetings/find-an-al-anon-meeting/",
+    "redirected": false,
+    "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1032)",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:58; pages/meetings.html:60; pages/meetings.html:162"
+  },
+  {
+    "url": "https://ca.org/meetings/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://ca.org/meetings/",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:108; pages/meetings.html:222"
+  },
+  {
+    "url": "https://coda.org/find-a-meeting/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://coda.org/find-a-meeting/",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:68; pages/meetings.html:61; pages/meetings.html:174"
+  },
+  {
+    "url": "https://humanservices.arkansas.gov/contact-us/county-offices-map/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://humanservices.arkansas.gov/contact-us/county-offices-map/",
+    "redirected": false,
+    "error": "",
+    "files": "data/benefits-resources.json; pages/benefits.html; tools/link_corrections.json",
+    "lines": "data/benefits-resources.json:18; pages/benefits.html:65; pages/benefits.html:125; pages/benefits.html:238; tools/link_corrections.json:2; tools/link_corrections.json:2"
+  },
+  {
+    "url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/supplemental-nutrition-assistance-snap/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/supplemental-nutrition-assistance-snap/",
+    "redirected": false,
+    "error": "",
+    "files": "data/benefits-resources.json; pages/benefits.html",
+    "lines": "data/benefits-resources.json:92; pages/benefits.html:185; pages/benefits.html:517"
+  },
+  {
+    "url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/temporary-assistance-for-needy-families/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://humanservices.arkansas.gov/divisions-shared-services/county-operations/temporary-assistance-for-needy-families/",
+    "redirected": false,
+    "error": "",
+    "files": "data/benefits-resources.json; pages/benefits.html",
+    "lines": "data/benefits-resources.json:102; pages/benefits.html:113; pages/benefits.html:523"
+  },
+  {
+    "url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/net-non-emergency-transportation/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://humanservices.arkansas.gov/divisions-shared-services/medical-services/healthcare-programs/net-non-emergency-transportation/",
+    "redirected": false,
+    "error": "",
+    "files": "data/benefits-resources.json; pages/benefits.html",
+    "lines": "data/benefits-resources.json:122; pages/benefits.html:454; pages/benefits.html:535"
+  },
+  {
+    "url": "https://na.org/meetingsearch/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://na.org/meetingsearch/",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:38; pages/meetings.html:59; pages/meetings.html:138"
+  },
+  {
+    "url": "https://na.org/meetingsearch/virtual-meeting-search/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://na.org/meetingsearch/virtual-meeting-search/",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:48; pages/meetings.html:150"
+  },
+  {
+    "url": "https://oa.org/find-a-meeting/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://oa.org/find-a-meeting/",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:88; pages/meetings.html:198"
+  },
+  {
+    "url": "https://portal.mmis.arkansas.gov/armedicaid/member/Resources/SearchProviders/tabid/97/Default.aspx",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://portal.mmis.arkansas.gov/armedicaid/member/Resources/SearchProviders/tabid/97/Default.aspx",
+    "redirected": false,
+    "error": "",
+    "files": "data/benefits-resources.json; pages/benefits.html",
+    "lines": "data/benefits-resources.json:113; pages/benefits.html:382; pages/benefits.html:529"
+  },
+  {
+    "url": "https://www.aa.org/find-aa",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.aa.org/find-aa",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:18; pages/meetings.html:114"
+  },
+  {
+    "url": "https://www.aa.org/meeting-guide-app",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.aa.org/meeting-guide-app",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:8; pages/meetings.html:58; pages/meetings.html:102"
+  },
+  {
+    "url": "https://www.crystalmeth.org/meetings/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.crystalmeth.org/meetings/",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:98; pages/meetings.html:210"
+  },
+  {
+    "url": "https://www.fna.usda.gov/snap/state-directory",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.fna.usda.gov/snap/state-directory",
+    "redirected": false,
+    "error": "",
+    "files": "data/benefits-resources.json",
+    "lines": "data/benefits-resources.json:83"
+  },
+  {
+    "url": "https://www.fna.usda.gov/snap/supplemental-nutrition-assistance-program",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.fna.usda.gov/snap/supplemental-nutrition-assistance-program",
+    "redirected": false,
+    "error": "",
+    "files": "data/benefits-resources.json; pages/benefits.html",
+    "lines": "data/benefits-resources.json:74; pages/benefits.html:186; pages/benefits.html:493"
+  },
+  {
+    "url": "https://www.gamblersanonymous.org/ga/locations",
+    "status": "404",
+    "code": 404,
+    "final_url": "https://gamblersanonymous.org/ga/locations",
+    "redirected": true,
+    "error": "HTTP Error 404: Not Found",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:118; pages/meetings.html:234"
+  },
+  {
+    "url": "https://www.medicare.gov/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.medicare.gov/",
+    "redirected": false,
+    "error": "",
+    "files": "pages/benefits.html",
+    "lines": "pages/benefits.html:505"
+  },
+  {
+    "url": "https://www.medicare.gov/care-compare/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.medicare.gov/care-compare/",
+    "redirected": false,
+    "error": "",
+    "files": "data/benefits-resources.json; pages/benefits.html",
+    "lines": "data/benefits-resources.json:53; pages/benefits.html:67; pages/benefits.html:359"
+  },
+  {
+    "url": "https://www.medicare.gov/plan-compare/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.medicare.gov/plan-compare/",
+    "redirected": false,
+    "error": "",
+    "files": "data/benefits-resources.json; pages/benefits.html",
+    "lines": "data/benefits-resources.json:41; pages/benefits.html:292; pages/benefits.html:370"
+  },
+  {
+    "url": "https://www.saa-meetings.org/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.saa-meetings.org/",
+    "redirected": false,
+    "error": "",
+    "files": "data/meeting-resources.json; pages/meetings.html",
+    "lines": "data/meeting-resources.json:128; pages/meetings.html:246"
+  },
+  {
+    "url": "https://www.shiphelp.org/",
+    "status": "ok",
+    "code": 200,
+    "final_url": "https://www.shiphelp.org/",
+    "redirected": false,
+    "error": "",
+    "files": "data/benefits-resources.json; pages/benefits.html",
+    "lines": "data/benefits-resources.json:64; pages/benefits.html:293; pages/benefits.html:511"
+  },
+  {
+    "url": "https://www.ssa.gov/medicare/sign-up",
+    "status": "blocked",
+    "code": 403,
+    "final_url": "https://www.ssa.gov/medicare/sign-up",
+    "redirected": false,
+    "error": "HTTP Error 403: Forbidden",
+    "files": "data/benefits-resources.json; pages/benefits.html",
+    "lines": "data/benefits-resources.json:30; pages/benefits.html:66; pages/benefits.html:291; pages/benefits.html:499"
+  }
+]

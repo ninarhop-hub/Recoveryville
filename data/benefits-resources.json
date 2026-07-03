@@ -71,7 +71,7 @@
     "name": "USDA SNAP",
     "category": "Federal SNAP Information",
     "description": "Official federal SNAP program information.",
-    "url": "https://www.fns.usda.gov/snap/supplemental-nutrition-assistance-program",
+    "url": "https://www.fna.usda.gov/snap/supplemental-nutrition-assistance-program",
     "programs": [
       "SNAP"
     ]
@@ -80,7 +80,7 @@
     "name": "USDA SNAP State Directory",
     "category": "Federal SNAP Information",
     "description": "USDA state directory for SNAP contact and application information.",
-    "url": "https://www.fns.usda.gov/snap/state-directory",
+    "url": "https://www.fna.usda.gov/snap/state-directory",
     "programs": [
       "SNAP"
     ]
