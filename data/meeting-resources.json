@@ -1,0 +1,132 @@
+[
+  {
+    "name": "Alcoholics Anonymous Meeting Guide App",
+    "program": "AA",
+    "category": "Alcohol",
+    "type": "App / meeting finder",
+    "description": "Official A.A. app that lists in-person and online meetings using information supplied by A.A. service entities.",
+    "url": "https://www.aa.org/meeting-guide-app",
+    "best_for": "Fastest way to find nearby A.A. meetings by location.",
+    "notes": "Meeting data is refreshed frequently through A.A. service entities."
+  },
+  {
+    "name": "Find A.A. Near You",
+    "program": "AA",
+    "category": "Alcohol",
+    "type": "Official locator",
+    "description": "A.A. General Service Office locator for local A.A. resources and service offices.",
+    "url": "https://www.aa.org/find-aa",
+    "best_for": "Finding local A.A. service offices, intergroups, and area resources.",
+    "notes": "A.A. says this page is not itself a meeting finder; it points people to local A.A. resources."
+  },
+  {
+    "name": "Online Intergroup of A.A.",
+    "program": "AA",
+    "category": "Alcohol",
+    "type": "Online meetings",
+    "description": "Online A.A. meeting directory.",
+    "url": "https://aa-intergroup.org/meetings/",
+    "best_for": "Finding online A.A. meetings.",
+    "notes": "Useful when transportation, schedule, or location is a barrier."
+  },
+  {
+    "name": "Narcotics Anonymous \u2014 Find NA Near You",
+    "program": "NA",
+    "category": "Drugs / substance use",
+    "type": "Official locator",
+    "description": "NA World Services locator for local NA websites and phonelines.",
+    "url": "https://na.org/meetingsearch/",
+    "best_for": "Finding local NA communities that maintain in-person meeting information.",
+    "notes": "NA World Services says it does not keep a central database of in-person meetings."
+  },
+  {
+    "name": "Narcotics Anonymous Virtual Meeting Finder",
+    "program": "NA",
+    "category": "Drugs / substance use",
+    "type": "Virtual meetings",
+    "description": "NA World Services virtual meeting finder.",
+    "url": "https://na.org/meetingsearch/virtual-meeting-search/",
+    "best_for": "Finding online NA meetings by language, location, format, day, and meeting type.",
+    "notes": "Results display in the user's current time zone."
+  },
+  {
+    "name": "Al-Anon Meeting Search",
+    "program": "Al-Anon",
+    "category": "Families and friends",
+    "type": "Official meeting search",
+    "description": "Al-Anon meeting search for families and friends affected by someone else's drinking.",
+    "url": "https://al-anon.org/al-anon-meetings/find-an-al-anon-meeting/",
+    "best_for": "Finding in-person, hybrid, or electronic Al-Anon meetings.",
+    "notes": "Al-Anon encourages people to check meeting details and map pins before attending."
+  },
+  {
+    "name": "Co-Dependents Anonymous Meeting Locator",
+    "program": "CoDA",
+    "category": "Relationships / codependency",
+    "type": "Official meeting locator",
+    "description": "CoDA locator for U.S., international, online, phone, and step-study meetings.",
+    "url": "https://coda.org/find-a-meeting/",
+    "best_for": "Finding CoDA meetings by state, city, online format, phone, or meeting focus.",
+    "notes": "Includes filters for online, phone, step-study, LGBTQA+, women-only, men-only, and CoDAteen."
+  },
+  {
+    "name": "ACA Meeting Search",
+    "program": "ACA",
+    "category": "Family dysfunction / adult children",
+    "type": "Official meeting search",
+    "description": "Adult Children of Alcoholics and Dysfunctional Families meeting search.",
+    "url": "https://adultchildren.org/meeting-search/",
+    "best_for": "Finding ACA in-person, online, telephone, and study group options.",
+    "notes": "ACA also lists online/telephone-only meetings and study groups."
+  },
+  {
+    "name": "Overeaters Anonymous Meeting Finder",
+    "program": "OA",
+    "category": "Food behaviors",
+    "type": "Official meeting finder",
+    "description": "OA meeting finder for face-to-face, online, phone, and non-real-time meetings.",
+    "url": "https://oa.org/find-a-meeting/",
+    "best_for": "Finding support for compulsive eating, food behaviors, and related recovery.",
+    "notes": "OA recommends contacting the meeting contact person to make sure information is current."
+  },
+  {
+    "name": "Crystal Meth Anonymous Meeting Directory",
+    "program": "CMA",
+    "category": "Methamphetamine",
+    "type": "Meeting directory",
+    "description": "Crystal Meth Anonymous meeting directory.",
+    "url": "https://crystalmeth.org/meetings/",
+    "best_for": "Finding CMA meetings for people seeking recovery from crystal meth.",
+    "notes": "Includes in-person and online meeting options where available."
+  },
+  {
+    "name": "Cocaine Anonymous Meeting Finder",
+    "program": "CA",
+    "category": "Cocaine / all mind-altering substances",
+    "type": "Meeting finder",
+    "description": "Cocaine Anonymous meeting resources.",
+    "url": "https://ca.org/meetings/",
+    "best_for": "Finding CA meetings for people seeking freedom from cocaine and other mind-altering substances.",
+    "notes": "Availability varies by region."
+  },
+  {
+    "name": "Gamblers Anonymous Meeting Directory",
+    "program": "GA",
+    "category": "Gambling",
+    "type": "Meeting directory",
+    "description": "Gamblers Anonymous meeting locations.",
+    "url": "https://www.gamblersanonymous.org/ga/locations",
+    "best_for": "Finding GA meetings for compulsive gambling recovery.",
+    "notes": "Check local details before attending."
+  },
+  {
+    "name": "Sex Addicts Anonymous Meeting Search",
+    "program": "SAA",
+    "category": "Sexual behavior",
+    "type": "Meeting finder",
+    "description": "SAA meeting search for in-person, telemeetings, and online meetings.",
+    "url": "https://saa-recovery.org/meetings/",
+    "best_for": "Finding SAA meetings and telemeetings.",
+    "notes": "Use privacy judgment when searching or attending."
+  }
+]
